@@ -1,51 +1,89 @@
 {
-    // Default schema
-    "$schema": "https://opencode.ai/config.json",
+  //======= DEFAULTS ========//
+  "$schema": "https://opencode.ai/config.json",
+  "share": "disabled",
 
-    "disabled_providers": ["opencode"],
-    "providers": {
-      "strata": {
-        "package": "@opencode/ai/providers/openai-compatible",
-        "name": "Strata",
-        "settings": {
-          "baseURL": "http://127.0.0.1:8080/v1",
-        },
-        "models": {
-          "qwen4-35b-a3b-ud-q8_k_xl": {
-            "name": "Qwen4-35B-A3B",
-            "type": "chat",
-            "limit": {
-              "context": 131072,
-              "input": 126976,
-              "output": 16384
-            },
-            "capabilities": {
-              "reasoning": {
-                "supported": true,
-                "effort": [
-                  "low",
-                  "medium",
-                  "high"
-                ],
-                "toggle": true
-              },
-              "input": [
-                "text"
+  //======= PROVIDERS =======//
+  "disabled_providers": ["opencode"],
+  "providers": {
+    "strata": {
+      "package": "@opencode/ai/providers/openai-compatible",
+      "name": "Strata",
+      "settings": {
+        "baseURL": "http://127.0.0.1:8080/v1",
+      },
+      "models": {
+        "qwen4-35b-a3b-ud-q8_k_xl": {
+          "name": "Qwen4-35B-A3B",
+          "type": "chat",
+          "limit": {
+            "context": 131072,
+            "input": 126976,
+            "output": 16384
+          },
+          "capabilities": {
+            "reasoning": {
+              "supported": true,
+              "effort": [
+                "low",
+                "medium",
+                "high"
               ],
-              "output": [
-                "text"
-              ],
-              "tools": true,
+              "toggle": true
             },
-            "compatibility": {
-              "reasoningField": "reasoning_content"
-            },
-          }
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ],
+            "tools": true,
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
         }
       }
+    }
+  },
+
+  //======== AGENTS =========//
+  "agents": {
+    "plan": { "disabled": true },
+    "build": { "disabled": true },
+    "scholar": {
+      "color": "#a6793a",
+      "permissions": [
+
+      ],
     },
-    "compaction": {
-      "auto": true,
-      "buffer": 60548
+    "author": {
+      "color": "#c14964",
+      "permissions": [
+
+      ],
     },
-  }
+    "worker": {
+      "color": "#c14964",
+      "permissions": [
+
+      ],
+    },
+  },
+
+  //========== MCP ==========//
+  "mcp": {
+    "servers": {
+
+    },
+  },
+
+  //====== PERMISSIONS ======//
+  "permissions": [
+
+  ],
+
+  //========= OTHER =========//
+  "instructions": [],
+  "plugins": [],
+}
