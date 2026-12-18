@@ -1,0 +1,51 @@
+{
+    // Default schema
+    "$schema": "https://opencode.ai/config.json",
+
+    "disabled_providers": ["opencode"],
+    "providers": {
+      "strata": {
+        "package": "@opencode/ai/providers/openai-compatible",
+        "name": "Strata",
+        "settings": {
+          "baseURL": "http://127.0.0.1:8080/v1",
+        },
+        "models": {
+          "qwen4-35b-a3b-ud-q8_k_xl": {
+            "name": "Qwen4-35B-A3B",
+            "type": "chat",
+            "limit": {
+              "context": 131072,
+              "input": 126976,
+              "output": 16384
+            },
+            "capabilities": {
+              "reasoning": {
+                "supported": true,
+                "effort": [
+                  "low",
+                  "medium",
+                  "high"
+                ],
+                "toggle": true
+              },
+              "input": [
+                "text"
+              ],
+              "output": [
+                "text"
+              ],
+              "tools": true,
+            },
+            "compatibility": {
+              "reasoningField": "reasoning_content"
+            },
+          }
+        }
+      }
+    },
+    "compaction": {
+      "auto": true,
+      "buffer": 60548
+    },
+  }
