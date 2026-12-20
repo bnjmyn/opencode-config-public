@@ -52,19 +52,19 @@
     "plan": { "disabled": true },
     "build": { "disabled": true },
     "scholar": {
-      "color": "#a6793a",
+      "color": "#C3D65A",
       "permissions": [
 
       ],
     },
     "author": {
-      "color": "#c14964",
+      "color": "#D6AB5A",
       "permissions": [
 
       ],
     },
     "worker": {
-      "color": "#c14964",
+      "color": "#D66D5A",
       "permissions": [
 
       ],
