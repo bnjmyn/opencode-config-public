@@ -12,6 +12,7 @@
       "settings": {
         "baseURL": "http://127.0.0.1:8080/v1",
       },
+      /*
       "models": {
         "qwen4-35b-a3b-ud-q8_k_xl": {
           "name": "Qwen4-35B-A3B",
@@ -44,6 +45,7 @@
           },
         }
       }
+      */
     }
   },
 
@@ -54,22 +56,27 @@
     "scholar": {
       "color": "#C3D65A",
       "permissions": [
-
+        { "action": "edit", "resource": "*", "effect": "deny" },
+        { "action": "shell", "resource": "*", "effect": "ask" },
+        { "action": "skill", "resource": "*", "effect": "allow" },
       ],
     },
     "author": {
       "color": "#D6AB5A",
       "permissions": [
-
+        { "action": "edit", "resource": "*", "effect": "allow" },
+        { "action": "shell", "resource": "*", "effect": "ask" },
+        { "action": "skill", "resource": "*", "effect": "allow" },
       ],
     },
     "worker": {
       "color": "#D66D5A",
       "permissions": [
-
+        { "action": "shell", "resource": "*", "effect": "allow" },
       ],
     },
   },
+  "default_agent": "scholar",
 
   //========== MCP ==========//
   "mcp": {
